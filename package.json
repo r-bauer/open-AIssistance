@@ -1,5 +1,6 @@
 {
   "name": "open-aissistance",
+  "description": "Open-source desktop assistant for live meetings with transcription and contextual suggestions.",
   "private": true,
   "version": "0.1.0",
   "type": "module",
